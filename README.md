@@ -81,6 +81,10 @@ Select **Body → raw → JSON** in Postman:
 
 For an update request, send only the fields that need to change.
 
+## Postman testing
+
+Import `postman/Student-Management-API.postman_collection.json` into Postman. The collection includes Create, Get All, Get By ID, Update and Delete requests. Set the `studentId` collection variable to the `_id` returned by the Create Student request before testing the ID-based requests.
+
 ## Postman testing checklist
 
 1. Send POST to `http://localhost:5000/api/students` with the example JSON.
